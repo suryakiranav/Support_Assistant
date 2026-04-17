@@ -1,0 +1,13 @@
+# Env files
+.env
+.env.*
+!.env.example
+
+# Python cache/logs
+__pycache__/
+*.pyc
+*.log
+
+# Frontend dependencies/build
+Frontend/node_modules/
+Frontend/dist/

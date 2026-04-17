@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Refund Policy",
+    "content": "Customers can request refunds within 7 days of delivery. Refunds are processed within 5-7 business days. Refund requests beyond the 7-day window will be rejected. Used products are not eligible for refunds. Original packaging is required for return and refund processing. Partial refunds may be issued for items returned without original packaging or with missing accessories."
+  },
+  {
+    "title": "Return Policy",
+    "content": "Customers may return items within 7 days of delivery. The item must be unused and in original packaging. Damaged, used, or late return requests (beyond 7 days) will be rejected. Customers with missing items in their package may request a refund or replacement. Return pickups can be rescheduled if the initial attempt fails."
+  },
+  {
+    "title": "Replacement Policy",
+    "content": "Replacements are offered for defective, damaged, or wrong items delivered. Replacement requests must be raised within 7 days. Size mismatches can be resolved by exchange. Broken or defective items upon arrival are eligible for immediate replacement initiation."
+  },
+  {
+    "title": "Delivery Policy",
+    "content": "Delivery is expected within the standard timeline communicated at order. If delivery is delayed beyond 5 days from the expected date, customers can escalate. Orders delayed due to weather or courier issues will be communicated proactively. Delivery rescheduling is allowed upon customer request. Wrong delivery address issues should be raised immediately for correction."
+  },
+  {
+    "title": "Payment & Billing Policy",
+    "content": "If a payment is deducted but the order fails, a refund will be processed within 5 business days. Double payments are refunded promptly. Refund delays beyond 7 days should be escalated. Cashback and wallet credits are processed after verification. Incorrect billing amounts will be corrected and excess refunded. Payment failures should be retried with a different payment method or bank assistance."
+  },
+  {
+    "title": "Order Cancellation Policy",
+    "content": "Orders can be cancelled before dispatch. Once dispatched, cancellation is not possible; customers must initiate a return instead. Duplicate orders will be cancelled and any extra payment refunded. Modification of orders is allowed before dispatch only."
+  },
+  {
+    "title": "Account & Security Policy",
+    "content": "Customers can reset their password using the email link sent to their registered email. Locked accounts are unlocked within a short time. Compromised or hacked accounts are secured immediately and credentials reset. Account suspensions are reviewed by the support team. Identity verification is required for sensitive changes like phone number updates."
+  },
+  {
+    "title": "Technical Support Policy",
+    "content": "App crashes and slow performance can be resolved by clearing cache, updating the app, or reinstalling. OTP issues may be caused by network problems; OTP can be resent. Login session expiry requires users to log in again. Checkout errors should be resolved by clearing data and retrying. Critical bugs are escalated to the technical team for urgent fixes."
+  },
+  {
+    "title": "Offers, Coupons & Cashback Policy",
+    "content": "Coupons and promo codes must be valid and applicable to the product. Expired offers cannot be redeemed but alternate offers may be provided. Cashback is credited after eligibility verification. Discounts are applied as per offer rules; conflicting offers result in the best offer being applied. Referral bonuses are credited after verification of successful referral."
+  },
+  {
+    "title": "Damaged Item Policy",
+    "content": "Items damaged on arrival are eligible for full return or replacement. Items damaged after a few days of use may fall under warranty coverage. Warranty coverage is assessed based on the nature of damage. Items damaged after extended use are not eligible for return but may be covered under warranty."
+  },
+  {
+    "title": "Escalation Policy",
+    "content": "Critical, severe, or unresolved issues are escalated to senior support or specialized teams. High-priority complaints such as payment failures, account security issues, or major app bugs receive immediate attention. Escalated cases are tracked and resolved with priority. Customers will be informed of escalation status."
+  },
+  {
+    "title": "Invoice & Order Confirmation Policy",
+    "content": "Order confirmations are sent to the registered email upon successful placement. Invoice copies can be downloaded from the app or requested from support. If confirmation is not received, it can be resent upon request. Orders not visible in the app may be backend sync issues that support will resolve."
+  }
+]
